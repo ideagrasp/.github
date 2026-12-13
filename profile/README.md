@@ -6,26 +6,103 @@
 
 <p align="center">
   <a href="https://ideagrasp.io"><img src="https://img.shields.io/badge/Website-ideagrasp.io-38bdf8?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://ideagrasp.io/studio"><img src="https://img.shields.io/badge/Workspace-Web_Studio-0ea5e9?style=flat-square" alt="Web Studio" /></a>
   <a href="https://ideagrasp.io/features"><img src="https://img.shields.io/badge/Creative_Tools-83_Tools_%C2%B7_20%2B_Models-6366f1?style=flat-square" alt="83 Tools" /></a>
   <a href="https://ideagrasp.io/pricing"><img src="https://img.shields.io/badge/Pricing-%240%2Fmo_%C2%B7_100_Free_Credits-10b981?style=flat-square" alt="Pricing" /></a>
+  <a href="https://ideagrasp.io/studio"><img src="https://img.shields.io/badge/Workspace-Web_Studio-0ea5e9?style=flat-square" alt="Studio" /></a>
+  <a href="https://github.com/ideagrasp/idea-grasp-marketplace/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-slate?style=flat-square" alt="MIT License" /></a>
 </p>
 
-## Welcome to Idea Grasp
+# Idea Grasp — 83 AI Creative Tools Inside Your AI Chat
 
-**Idea Grasp** is an AI creative MCP gateway connecting **Claude, ChatGPT, Google Antigravity, Cursor, Codex, and OpenClaw** to **83 creative tools and 20+ frontier models** — without stacked monthly subscriptions or endless tab-switching.
+**Generate and edit cinema videos, reference-locked product photoshoots, private voice clones, 1:1 AI singing covers, Whisper captions, and 3D assets directly inside Claude, ChatGPT, Google Antigravity, Cursor, Codex, and OpenClaw.**
 
-- **Create & Iterate in One Window:** Generate cinema videos, reference-locked product photos, private voice clones, 1:1 singing covers, Whisper captions, and 3D assets directly inside your chat.
-- **Reference, Edit & Organize Seamlessly:** Pull up any past image or video right in your current AI conversation to swap characters, reframe to 9:16, upscale to 4K, lip-sync, or burn captions — and organize everything by Project, Character, and tags synced 2-way with **[ideagrasp.io/studio](https://ideagrasp.io/studio)**.
-- **Transparent Pay-As-You-Go:** `$0/mo` subscription · **100 free trial credits** (no card required) · Purchased credits never expire · Automatic instant refunds on failed renders.
+- **Website:** https://ideagrasp.io
+- **Web Studio & Library:** https://ideagrasp.io/studio
+- **Official Plugin Repo:** https://github.com/ideagrasp/idea-grasp-marketplace
+- **Remote MCP Endpoint:** `https://app.ideagrasp.io/mcp`
+- **Bundled Thin Skills:** **30** focused skills (`1` router + `29` outcome skills)
 
-### Featured Repository
+---
 
-- **[`ideagrasp/idea-grasp-marketplace`](https://github.com/ideagrasp/idea-grasp-marketplace)** — Official remote MCP plugin (`https://app.ideagrasp.io/mcp`) and 30 thin creative skills for Claude, ChatGPT, Google Antigravity, Cursor, Codex, and OpenClaw.
+## Why We Built Idea Grasp (The Pain Points)
 
-### Links
+Creating studio-grade media with AI today is fragmented and expensive:
 
-- Website: https://ideagrasp.io
-- Web Studio: https://ideagrasp.io/studio
-- Features & Pricing: https://ideagrasp.io/features · https://ideagrasp.io/pricing
-- Support: `support@ideagrasp.io`
+- **Stacked Subscriptions That Reset Every Month:** Creators pay `$120–$200/mo` across separate tools (Higgsfield, Runway, HeyGen, ElevenLabs, Descript) only to watch unused credits vanish every 30 days.
+- **Endless Tab-Switching:** You draft a script in Claude or ChatGPT, upload images to a second app, animate in a third, add voiceover in a fourth, and burn captions in a fifth.
+- **Lost Files & One-Off Generations:** Generated images and videos get buried in endless chat scrollback or messy `Downloads` folders—you can't easily pull up a clip from yesterday, reference it in your current AI window, continue editing it, or keep campaign assets organized.
+- **Black-Box Billing & Runaway Agent Loops:** Most AI creative tools charge opaque prices and never refund failed, blank, or glitched renders.
+- **API Key & Model Fatigue:** Managing 6+ separate provider accounts, keys, and fast-changing model parameters just to make one 5-second video.
+
+---
+
+## Product Highlights
+
+| Highlight | What It Means For You |
+|---|---|
+| **One Link → 83 Tools & 20+ Top Models** | Connect `https://app.ideagrasp.io/mcp` once — no separate API keys for Seedance 2.5, Kling 4.0 Omni, Nano Banana 2, GPT Image 2, MiniMax H3, Whisper, or ElevenLabs. |
+| **`$0/mo` · Purchased Credits Never Expire** | Start with **100 free trial credits** (no credit card). Top up `$10 = 1,000 cr` (or any custom `$5–$500` amount) and keep unused credits forever. |
+| **Built-In Spend Guardrails & Auto-Refunds** | Exact credit cost shown before running, `$0.16` storyboard approval gates before `$0.75` video renders, configurable `>200 cr` confirmation threshold, and **automatic instant credit refunds** on failed or corrupted outputs. |
+| **Private Voice Cloning & Locked Characters** | Uploaded voice samples stay strictly in isolated private storage (never public CDNs, zero model training, delete anytime). Reuse locked Characters across multi-shot films & 1:1 singing covers. |
+| **In-Chat Asset Referencing & Iterative Editing** | Search (`search_assets`) or reference any past image, video, or audio right inside your current AI window to keep editing—swap characters/objects, trim, reframe to 9:16, upscale to 4K, lip-sync, burn captions, or stitch clips without downloading or re-uploading. |
+| **Built-In Asset & Project Organization** | Group assets by **Project**, **Character**, tags, and favorites directly from chat (`create_budget_project`, `assign_to_budget_project`, `update_asset`) or in the 2-way synced **[Web Studio](https://ideagrasp.io/studio)**—rename, preview, and copy Asset IDs back into chat in 1 click. |
+| **Always Up-to-Date Thin Skills** | Workflow playbooks and model routing live server-side (`find_workflows` / `get_workflow`), so you always get the newest models without updating this plugin. |
+
+---
+
+## Transparent Model & Credit Pricing (`1 credit = $0.01`)
+
+| Capability | Featured Models | Exact Price |
+|---|---|---|
+| **Cinema Video Generation** | Seedance 2.5, MiniMax H3, Wan 3.0 | **75 credits (`$0.75`)** / 5s clip |
+| **Video Character & Object Swap** | Kling 4.0 Omni Edit | **125 credits (`$1.25`)** / 5s clip |
+| **Locked Product & Character Photos** | Nano Banana 2, Seedream 5.5 | **16 credits (`$0.16`)** / image |
+| **Typography & Editorial Posters** | GPT Image 2, Nano Banana Pro 4K | **24 credits (`$0.24`)** / image |
+| **Private Voice Cloning** | Isolated Workspace Storage | **250 credits (`$2.50`)** one-time |
+| **1:1 Singing Cover + Lyric Video** | Demucs + Private RVC + Whisper Sync | **35–80 credits (`$0.35–$0.80`)** |
+| **Transcription & Reels Captions** | Whisper Word-Level Alignment | **12 credits (`$0.12`)** / min |
+| **4K Upscale & Instant Cutouts** | AuraSR, BiRefNet v2 | **4 credits (`$0.04`)** / image |
+
+> Full interactive calculator & all 83 tools: **[ideagrasp.io/pricing](https://ideagrasp.io/pricing)** · **[ideagrasp.io/features](https://ideagrasp.io/features)**
+
+---
+
+## Supported AI Clients
+
+| Client | Connection Method | Auth | Bundled Skills |
+|---|---|---|---|
+| **Claude (Web / Desktop / Code)** | Remote MCP (`https://app.ideagrasp.io/mcp`) | OAuth 2.1 | `.claude-plugin` |
+| **ChatGPT** | Apps & Connectors → Remote MCP | OAuth 2.1 | Via MCP Workflows |
+| **Google Antigravity** | `~/.gemini/config/mcp_config.json` | OAuth 2.1 | Native Skills |
+| **Cursor** | `~/.cursor/mcp.json` or Plugin Marketplace | OAuth 2.1 | `.cursor-plugin` |
+| **Codex** | `.codex-plugin` / Remote MCP | OAuth 2.1 | `.codex-plugin` |
+| **OpenClaw** | Remote MCP (`https://app.ideagrasp.io/mcp`) | OAuth 2.1 | Native Skills |
+
+---
+
+## 1-Step AI Install (Recommended)
+
+Copy and paste this single prompt into **Claude, ChatGPT, Google Antigravity, Cursor, Codex, or OpenClaw**:
+
+> *"Install the Idea Grasp remote MCP server (`https://app.ideagrasp.io/mcp`) and its thin skills from `https://github.com/ideagrasp/idea-grasp-marketplace` so you can generate videos, images, voiceovers, music, and captions for me. Then guide me to sign in and claim my 100 free credits."*
+
+---
+
+## Try Your First 3 Prompts (Covered by 100 Free Credits)
+
+Once connected, paste any of these directly into your chat:
+
+1. **Cinema Product Commercial (`75 credits`):**
+   > *"Generate a 5-second luxury commercial video of an amber glass fragrance bottle on dark wet basalt stone with slow-motion water droplets, golden rim light, and crisp ASMR audio."*
+2. **Locked Studio Product Photoshoot (`16 credits`):**
+   > *"Shoot this product photo on a sunlit travertine stone desk with crisp morning shadows — keep every logo and label detail 100% locked."*
+3. **Reference, Continue Editing & Organize in Chat (`12–75 credits`):**
+   > *"Find the amber fragrance video I just made, reframe it to 9:16 for Reels, burn bold Whisper captions, and file both versions under my 'Q4 Launch' project."*
+
+---
+
+## Privacy, Security & Support
+
+- **No AI Model Training:** We never train models on your private prompts, brand assets, uploaded photos, or voice recordings.
+- **Commercial Ownership:** You own the outputs you generate and can use them freely for paid ads, ecommerce, YouTube, and client work.
+- **Support & Docs:** [ideagrasp.io](https://ideagrasp.io) · [Privacy Policy](https://ideagrasp.io/privacy) · [Terms of Service](https://ideagrasp.io/terms) · `support@ideagrasp.io`
